@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stripe EJS App</title>
+</head>
+<body>
+    <h1>Welcome to the Stripe EJS App</h1>
+    <form action="/payment" method="POST">
+        <label for="amount">Amount:</label>
+        <input type="number" id="amount" name="amount" required>
+        <button type="submit">Pay</button>
+    </form>
+    <!-- Example form for testing -->
+    <form action="/payment" method="POST">
+      <input type="hidden" name="amount" value="1000" /> <!-- $10.00 -->
+      <input type="hidden" name="currency" value="usd" />
+      <input type="hidden" name="source" value="tok_visa" />
+      <button type="submit">Pay $10</button>
+    </form>
+</body>
+</html>
